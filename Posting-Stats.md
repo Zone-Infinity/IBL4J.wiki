@@ -1,6 +1,6 @@
 # Posting Stats
 
-You'll need a `me.infinity.ibl.IBL` instance. If not done already [Initialize it](Initialization.md).
+You'll need a `me.infinity.ibl.IBL` instance. If not done already [Initialize it](./Initialization).
 
 ## Posting only Server Count
 

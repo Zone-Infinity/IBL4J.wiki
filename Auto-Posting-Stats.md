@@ -1,6 +1,6 @@
 # Auto Posting Stats
 
-You'll need a `me.infinity.ibl.IBL` instance. If not done already [Initialize it](Initialization.md).<br>
+You'll need a `me.infinity.ibl.IBL` instance. If not done already [Initialize it](./Initialization).<br>
 
 Auto Post methods should be called in your `onReady()` method.
 

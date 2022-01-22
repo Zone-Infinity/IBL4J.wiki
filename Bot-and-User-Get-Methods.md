@@ -4,7 +4,7 @@ Here's how you can fetch ibl data from the api.
 
 ## Getting your bot data
 
-You'll need a `me.infinity.ibl.IBL` instance. If not done already [Initialize it](Initialization.md).
+You'll need a `me.infinity.ibl.IBL` instance. If not done already [Initialize it](./Initialization).
 
 ```java
 // bot is me.infinity.ibl.data.entities.IBLBot instance.
