@@ -60,14 +60,4 @@ You will also have to import okhttp and jackson-databind because of some jitpack
 </dependency>
 ```
 
-<br>
-<div style="float: left;">
-
-[< Previous<br>Home](Home.md)
-</div>
-<div style="float: right; text-align: right;">
-
-[Next ><br>Initialization](Initialization.md)
-</div>
-
 [jitpack]:https://img.shields.io/jitpack/v/github/Zone-Infinity/IBL4J?style=flat-square

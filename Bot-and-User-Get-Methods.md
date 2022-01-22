@@ -48,16 +48,6 @@ IBL.getUserInfo("USER_ID", user -> {
 
 > **NOTE:** See the [User Structure][user-structure] and [Example Structure][user-example-structure]
 
-<br>
-<div style="float: left;">
-
-[< Previous<br>Auto Posting Stats](Auto-Posting-Stats.md)
-</div>
-<div style="float: right; text-align: right;">
-
-[Next ><br>Custom IBL Discord Client](Custom-IBL-Discord-Client.md)
-</div>
-
 [bot-structure]:https://guide.infinitybots.gg/docs/api/bots#bot-structure
 [bot-example-structure]:https://guide.infinitybots.gg/docs/api/bots#example-structure
 [user-structure]:https://guide.infinitybots.gg/docs/api/users#structure

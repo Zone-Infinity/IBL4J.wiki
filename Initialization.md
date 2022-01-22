@@ -40,13 +40,3 @@ IBLDiscordClient discordClient = new JDAClient(discordApi);
 ## Other/Custom Library Setup
 
 Example of other or Custom Library [IBLDiscordClient](Custom-IBL-Discord-Client.md).
-
-<br>
-<div style="float: left;">
-
-[< Previous<br>Installation](Installation.md)
-</div>
-<div style="float: right; text-align: right;">
-
-[Next ><br>Posting Stats](Posting-Stats.md)
-</div>

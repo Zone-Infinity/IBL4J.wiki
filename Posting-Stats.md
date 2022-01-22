@@ -17,13 +17,3 @@ ibl.postStats(response ->
     System.out.println(response.getMessage());
 );
 ```
-
-<br>
-<div style="float: left;">
-
-[< Previous<br>Initialization](Initialization.md)
-</div>
-<div style="float: right; text-align: right;">
-
-[Next ><br>Auto Posting Stats](Auto-Posting-Stats.md)
-</div>

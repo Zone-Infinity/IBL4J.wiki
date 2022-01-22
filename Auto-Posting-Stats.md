@@ -30,13 +30,3 @@ ibl.autoPostStats(Executors.newSingleThreadScheduledExecutor(), 5, TimeUnit.MINU
     System.out.println(response.getMessage());
 });
 ```
-
-<br>
-<div style="float: left;">
-
-[< Previous<br>Posting Stats](Posting-Stats.md)
-</div>
-<div style="float: right; text-align: right;">
-
-[Next ><br>Bot and User Get Methods](Bot-and-User-Get-Methods.md)
-</div>

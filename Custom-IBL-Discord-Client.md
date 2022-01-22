@@ -31,9 +31,3 @@ Then You can initialize the `IBLDiscordClient`.
 ```java
 IBLDiscordClient discordClient = new CustomClient(library);
 ```
-
-<br>
-<div style="float: left;">
-
-[< Previous<br>Bot and User Get Methods](Bot-and-User-Get-Methods.md)
-</div>
