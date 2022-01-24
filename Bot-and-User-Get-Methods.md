@@ -37,7 +37,7 @@ IBL.getBotStats("BOT_ID", bot -> {
 
 ```java
 IBL.getUserInfo("USER_ID", user -> {
-    if(!user.exists()) System.out.println("Bot doesn't exist on the list");
+    if(!user.exists()) System.out.println("User doesn't exist on the list");
 
     // Is a staff or not
     System.out.println(user.isStaff());
