@@ -10,3 +10,4 @@ This wiki will tell you how to install, initialize and interact with the api.
 4. [Auto Posting Stats](./Auto-Posting-Stats)
 5. [Bot and User Get Methods](./Bot-and-User-Get-Methods)
 6. [Custom IBL Discord Client](./Custom-IBL-Discord-Client)
+7. [Webhooks](./Webhooks)

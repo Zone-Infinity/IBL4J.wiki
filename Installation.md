@@ -37,9 +37,12 @@ implementation 'com.github.Zone-Infinity.IBL4J:module-name:VERSION'
 | Library   | Module Name   |
 |-----------|---------------|
 | Core      | ibl4j         |
+|           |               |
 | JDA       | ibl-jda       |
 | Discord4J | ibl-discord4j |
 | Javacord  | ibl-javacord  |
+|           |               |
+| Webhooks  | ibl-webhooks  |
 
 <br>
 
